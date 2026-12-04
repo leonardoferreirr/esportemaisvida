@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /r/
+
+Sitemap: https://esportemaisvida.com.br/sitemap.xml
